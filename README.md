@@ -19,8 +19,6 @@ Update this section according to the technologies used in your project.
 
 📸 Preview
 
-<!-- Add a screenshot of your calculator here -->
-
 !Calculator Preview
 
 🚀 Getting Started
@@ -74,4 +72,4 @@ This project is open-source and available under the MIT License.
 
 ⭐ If you like this project, don't forget to give it a star!
 
-Made with ❤️ by [Your Name]
+Made with ❤️ by [Shrey Yadav]
